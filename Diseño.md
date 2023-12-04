@@ -24,6 +24,7 @@ Para el diseño de nuestro proyecto utilizamos este software, ya que con este mi
 ![image](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0)
 
 * Rodilla
+
 ![image](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734)
 
 * Coxa
