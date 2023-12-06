@@ -11,7 +11,7 @@ Este tipo de prototipos son fascinantes y versátiles, ya que pueden ser impleme
   La araña robótica, o SP1D3R, puede ser utilizada como una herramienta didáctica para enseñar conceptos clave de robótica y programación. Su diseño modular facilita la comprensión de los componentes y procesos involucrados en la creación y funcionamiento de un robot.
 
 * **Escaneo de entornos:**
-  Gracias a sus sensores avanzados y capacidad de movimiento, SP1D3R puede ser empleado para el escaneo detallado de entornos complejos. Esto resulta útil en aplicaciones como la cartografía de áreas de difícil acceso o la inspección de lugares peligrosos para los humanos.
+  SP1D3R pudiera ser empleado para el escaneo detallado de entornos complejos. Esto resulta útil en aplicaciones como la cartografía de áreas de difícil acceso o la inspección de lugares peligrosos para los humanos.
 
 * **Competencia:**
   SP1D3R puede participar en competiciones de robótica, poniendo a prueba su agilidad y capacidad para superar obstáculos. Esto no solo proporciona una plataforma para la innovación y el desarrollo tecnológico, sino que también fomenta la creatividad y la colaboración entre estudiantes y entusiastas de la robótica.
