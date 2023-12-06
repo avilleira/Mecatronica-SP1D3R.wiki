@@ -47,5 +47,3 @@ Para el diseño y simulación de nuestro proyecto, hemos utilizado FreeCAD, una 
 ![Ensamble Final](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f11fdcf2-521d-4895-a508-c6cc6c211f13)
 
 ---
-
-Esta estructura divide claramente las secciones, proporcionando una presentación ordenada y fácil de seguir para aquellos que revisen tu proyecto en FreeCAD. ¡Espero que te resulte útil!
