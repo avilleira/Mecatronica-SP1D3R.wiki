@@ -1,4 +1,3 @@
-# ELECTRÓNICA
 Para esta sección, se explica todos los elementos de los que se compone el SP1D3R. Se han tenido que ajustar los productos seleccionados para cumplir una relación de calidad-precio.
 
 ## Microprocesador: Raspberry Pi 3B+
