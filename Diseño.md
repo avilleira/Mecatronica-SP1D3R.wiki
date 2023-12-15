@@ -44,6 +44,5 @@ Para el diseño y simulación de nuestro proyecto, hemos utilizado FreeCAD, una 
 
 ## Ensamble Final
 
-![Ensamble Final](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f11fdcf2-521d-4895-a508-c6cc6c211f13)
-
+![Ensamble](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/dbe3627b-3b96-41e6-9c46-734582a58313)
 ---
