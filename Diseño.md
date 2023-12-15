@@ -10,7 +10,7 @@ Para el diseño y simulación de nuestro proyecto, hemos utilizado FreeCAD, una 
 
 1. **Tapa**
 
-   ![Tapa](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/17244b6d-9e10-4516-bffd-7124b6d8a339)
+   ![Tapa](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/52e091a6-00da-4593-afb8-ebd69f4b7dc0)
 
 2. **Base**
 
