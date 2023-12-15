@@ -4,7 +4,7 @@ En esta sección,explicaremos como solucionamos el problema de la comunicación 
 
 La biblioteca Paho MQTT es una implementación de código abierto del protocolo MQTT (Message Queuing Telemetry Transport) desarrollada en varios lenguajes de programación, incluyendo Python. MQTT es un protocolo de mensajería ligero y eficiente diseñado para situaciones donde la conectividad es limitada o inestable.
 
-![](https://github.com/avilleira/Mecatronica-SP1D3R/images/MQTT_protocol.png)
+![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/3f76223750d98fd8bd4e5d22182f83137c80a373/images/MQTT_protocol.png)
 
 Paho MQTT proporciona una implementación cliente tanto para publicar como para suscribirse a mensajes MQTT. Permite que dispositivos y aplicaciones se comuniquen de manera asíncrona mediante un modelo de publicación/suscripción, donde los dispositivos publican mensajes en "temas" y otros dispositivos pueden suscribirse a esos temas para recibir los mensajes.
 
