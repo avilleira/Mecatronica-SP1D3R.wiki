@@ -10,6 +10,6 @@ Paho MQTT proporciona una implementación cliente tanto para publicar como para 
 
 En el contexto de nuestro proyecto, la biblioteca Paho MQTT en Python se utiliza para establecer una comunicación eficiente entre la araña robótica y el sistema de control a través de mensajes MQTT. Pudiendo así darle órdenes a la araña
 
-![](https://github.com/avilleira/Mecatronica-SP1D3R/images/PubSubSp1d3r.png)
+![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/3f76223750d98fd8bd4e5d22182f83137c80a373/images/PubSubSp1d3r.png)
 
 Puedes encontrar más información sobre la biblioteca Paho MQTT para Python en la documentación oficial: [Paho Python Client](https://www.eclipse.org/paho/clients/python/).
