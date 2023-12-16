@@ -8,6 +8,16 @@ Inicialmente, enfrentamos el reto de familiarizarnos con las numerosas funciones
 
 En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor. La experiencia ha demostrado que, con dedicación y aprovechando los recursos disponibles, es posible superar los desafíos iniciales y lograr un resultado satisfactorio en la materialización de nuestras ideas.
 
+| Pieza  | Número de Piezas |
+| ------------- | ------------- |
+| Tapa  | 1  |
+| Base  | 1  |
+| Abajo | 1  |
+| Soporte | 6  |
+| Rodilla  | 6  |
+| Coxa  | 6  |
+| Articulacion | 12  |
+
 ## Diseños Individuales de las Piezas
 
 ### Estructura
@@ -45,13 +55,3 @@ En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor.
 
 ![Ensamble Final](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/dbe3627b-3b96-41e6-9c46-734582a58313)
 ---
-
-| Pieza  | Número de Piezas |
-| ------------- | ------------- |
-| Tapa  | 1  |
-| Base  | 1  |
-| Abajo | 1  |
-| Soporte | 6  |
-| Rodilla  | 6  |
-| Coxa  | 6  |
-| Articulacion | 12  |
