@@ -31,21 +31,43 @@ En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor.
 ### Patas
 * Las piezas que componen el soporte, rodilla, coxa y articulación se han tomado como referencia de un diseño previamente creado por otro autor para una araña robótica. La decisión de utilizar este recurso existente se basó en la conveniencia de aprovechar una solución ya probada y funcional. Sin embargo, se realizaron ajustes específicos en la pieza de la rodilla, debido a problemas identificados durante el ensamblaje. En particular, se abordó la cuestión del grosor insuficiente en ciertas áreas de la rodilla que resultaba en fragilidad durante el montaje. Estas modificaciones se llevaron a cabo con el objetivo de mejorar la resistencia y la durabilidad, adaptando el diseño original para cumplir con los requisitos específicos del proyecto.
 
-4. **Soporte**
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-gap: 10px;
+        }
 
-   ![Soporte](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0)
+        .grid-item {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
 
-5. **Rodilla**
+<div class="grid-container">
+    <div class="grid-item">
+        <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0" alt="Soporte">
+    </div>
+    <div class="grid-item">
+        <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734" alt="Rodilla">
+    </div>
+    <div class="grid-item">
+        <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/2280a066-e352-4f78-8a2a-3f920a3b1a74" alt="Coxa">
+    </div>
+    <div class="grid-item">
+        <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f0af3c17-1aed-4de2-8153-e4f0bd541245" alt="Articulación">
+    </div>
+</div>
 
-   ![Rodilla](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734)
-
-6. **Coxa**
-
-   ![Coxa](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/2280a066-e352-4f78-8a2a-3f920a3b1a74)
-
-7. **Articulación**
-
-   ![Articulación](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f0af3c17-1aed-4de2-8153-e4f0bd541245)
+</body>
+</html>
 
 8. **Ensamble**
 
