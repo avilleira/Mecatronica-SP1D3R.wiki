@@ -34,18 +34,18 @@ En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor.
 <body>
     <div class="fila">
         <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0/800/600">
+            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0" width="200" height="200">
         </div>
         <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734/800/600">
+            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734" width="200" height="200">
         </div>
     </div>
     <div class="fila">
         <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/2280a066-e352-4f78-8a2a-3f920a3b1a74/800/600">
+            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/2280a066-e352-4f78-8a2a-3f920a3b1a74" width="200" height="200">
         </div>
         <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f0af3c17-1aed-4de2-8153-e4f0bd541245/800/600">
+            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f0af3c17-1aed-4de2-8153-e4f0bd541245" width="200" height="200">
         </div>
     </div>
 </body>
