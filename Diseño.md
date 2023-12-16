@@ -31,24 +31,21 @@ En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor.
 ### Patas
 * Las piezas que componen el soporte, rodilla, coxa y articulación se han tomado como referencia de un diseño previamente creado por otro autor para una araña robótica. La decisión de utilizar este recurso existente se basó en la conveniencia de aprovechar una solución ya probada y funcional. Sin embargo, se realizaron ajustes específicos en la pieza de la rodilla, debido a problemas identificados durante el ensamblaje. En particular, se abordó la cuestión del grosor insuficiente en ciertas áreas de la rodilla que resultaba en fragilidad durante el montaje. Estas modificaciones se llevaron a cabo con el objetivo de mejorar la resistencia y la durabilidad, adaptando el diseño original para cumplir con los requisitos específicos del proyecto.
 
-<body>
-    <div class="fila">
-        <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0" width="200" height="200">
-        </div>
-        <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734" width="200" height="200">
-        </div>
-    </div>
-    <div class="fila">
-        <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/2280a066-e352-4f78-8a2a-3f920a3b1a74" width="200" height="200">
-        </div>
-        <div class="columna">
-            <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f0af3c17-1aed-4de2-8153-e4f0bd541245" width="200" height="200">
-        </div>
-    </div>
-</body>
+<div class="grid">
+  <div class="grid-item">
+    <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0" alt="Image 1">
+  </div>
+  <div class="grid-item">
+    <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734" alt="Image 2">
+  </div>
+  <div class="grid-item">
+    <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/2280a066-e352-4f78-8a2a-3f920a3b1a74" alt="Image 3">
+  </div>
+  <div class="grid-item">
+    <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f0af3c17-1aed-4de2-8153-e4f0bd541245" alt="Image 4">
+  </div>
+</div>
+
 
 8. **Ensamble**
 
