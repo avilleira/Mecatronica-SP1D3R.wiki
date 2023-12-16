@@ -2,7 +2,11 @@
 
 ## Introducción
 
-Para el diseño y simulación de nuestro proyecto, hemos utilizado FreeCAD, una herramienta versátil que nos permitió crear diseños detallados y realizar simulaciones de ensamblajes. La simulación es crucial para validar la integridad y funcionalidad del prototipo antes de la construcción física.
+En el desarrollo de nuestro proyecto, hemos confiado en la versatilidad de FreeCAD, esta herramienta nos ha brindado la capacidad de crear modelos detallados y realizar simulaciones de ensamblajes, un paso crucial para validar la integridad y funcionalidad del prototipo antes de pasar a la construcción física.
+
+Inicialmente, enfrentamos el reto de familiarizarnos con las numerosas funciones de FreeCAD. Sin embargo, a medida que exploramos y practicamos con cada una de sus características, descubrimos la potencia que ofrece para materializar nuestras ideas de diseño. Aprender a utilizar esta herramienta se volvió más accesible gracias a recursos en línea, como tutoriales y modelos existentes que compartían objetivos similares a los nuestros.
+
+En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor. La experiencia ha demostrado que, con dedicación y aprovechando los recursos disponibles, es posible superar los desafíos iniciales y lograr un resultado satisfactorio en la materialización de nuestras ideas.
 
 ## Diseños Individuales de las Piezas
 
@@ -21,12 +25,13 @@ Para el diseño y simulación de nuestro proyecto, hemos utilizado FreeCAD, una 
 
 3. **Abajo**
 * Destacan seis piezas en forma de cilindro en esta sección, diseñadas con el propósito de simular una articulación durante el ensamblaje de las patas de la base. Estas piezas cilíndricas cumplen una función crucial al facilitar el montaje, permitiendo una conexión fluida y eficiente entre las diferentes partes del conjunto. La elección de esta geometría cilíndrica no solo añade robustez al mecanismo, sino que también asegura una alineación adecuada durante el proceso de ensamblaje, garantizando así la estabilidad y funcionalidad óptimas del conjunto final.
+
    ![Abajo](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/3db0ea34-4027-4248-b588-0e2cfcdf136c)
 
 ### Patas
+* Las piezas que componen el soporte, rodilla, coxa y articulación se han tomado como referencia de un diseño previamente creado por otro autor para una araña robótica. La decisión de utilizar este recurso existente se basó en la conveniencia de aprovechar una solución ya probada y funcional. Sin embargo, se realizaron ajustes específicos en la pieza de la rodilla, debido a problemas identificados durante el ensamblaje. En particular, se abordó la cuestión del grosor insuficiente en ciertas áreas de la rodilla que resultaba en fragilidad durante el montaje. Estas modificaciones se llevaron a cabo con el objetivo de mejorar la resistencia y la durabilidad, adaptando el diseño original para cumplir con los requisitos específicos del proyecto.
 
 4. **Soporte**
-
 
    ![Soporte](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0)
 
@@ -47,6 +52,7 @@ Para el diseño y simulación de nuestro proyecto, hemos utilizado FreeCAD, una 
    ![Ensamble](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/e349f35e-1a73-4444-9472-709bedd07785)
 
 ## Ensamble Final
+* Para llevar a cabo el ensamblaje, se ha empleado la herramienta A2Plus dentro de FreeCAD. Esta herramienta se ha revelado como una elección eficaz, proporcionando una variedad de herramientas que simplifican y agilizan el proceso de montaje. A través de sus funciones especializadas, A2Plus ha permitido una integración eficiente de las diversas piezas del proyecto, asegurando una correcta alineación y funcionalidad del conjunto final. La versatilidad y las herramientas específicas disponibles en A2Plus han contribuido significativamente a la eficacia del proceso de ensamblaje, facilitando la gestión de componentes y optimizando la calidad del resultado final.
 
 ![Ensamble Final](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/dbe3627b-3b96-41e6-9c46-734582a58313)
 ---
