@@ -1,3 +1,11 @@
+<style>
+  .center-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+</style>
+
 # Proyecto en FreeCAD: Diseño y Simulación de SP1D3R
 
 ## Introducción
@@ -36,7 +44,10 @@ En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor.
 3. **Abajo**
 * Destacan seis piezas en forma de cilindro en esta sección, diseñadas con el propósito de simular una articulación durante el ensamblaje de las patas de la base. Estas piezas cilíndricas cumplen una función crucial al facilitar el montaje, permitiendo una conexión fluida y eficiente entre las diferentes partes del conjunto. La elección de esta geometría cilíndrica no solo añade robustez al mecanismo, sino que también asegura una alineación adecuada durante el proceso de ensamblaje, garantizando así la estabilidad y funcionalidad óptimas del conjunto final.
 
-<img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/3db0ea34-4027-4248-b588-0e2cfcdf136c" width="800" height="600">
+<img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/3db0ea34-4027-4248-b588-0e2cfcdf136c" 
+     width="700" 
+     height="500" 
+     class="center-image">
 
 ### Patas
 * Las piezas que componen el soporte, rodilla, coxa y articulación se han tomado como referencia de un diseño previamente creado por otro autor para una araña robótica. La decisión de utilizar este recurso existente se basó en la conveniencia de aprovechar una solución ya probada y funcional. Sin embargo, se realizaron ajustes específicos en la pieza de la rodilla, debido a problemas identificados durante el ensamblaje. En particular, se abordó la cuestión del grosor insuficiente en ciertas áreas de la rodilla que resultaba en fragilidad durante el montaje. Estas modificaciones se llevaron a cabo con el objetivo de mejorar la resistencia y la durabilidad, adaptando el diseño original para cumplir con los requisitos específicos del proyecto.
