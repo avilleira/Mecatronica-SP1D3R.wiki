@@ -54,7 +54,7 @@ Link: https://www.thingiverse.com/thing:1009659/files
 ## Ensamble Final
 * Para llevar a cabo el ensamblaje, se ha empleado la herramienta A2Plus dentro de FreeCAD. Esta herramienta se ha revelado como una elección eficaz, proporcionando una variedad de herramientas que simplifican y agilizan el proceso de montaje. A través de sus funciones especializadas, A2Plus ha permitido una integración eficiente de las diversas piezas del proyecto, asegurando una correcta alineación y funcionalidad del conjunto final. La versatilidad y las herramientas específicas disponibles en A2Plus han contribuido significativamente a la eficacia del proceso de ensamblaje, facilitando la gestión de componentes y optimizando la calidad del resultado final.
 
-https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f19fbba9-4be0-4452-9804-6685ac9502db
+![a](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/813a7e2f-1304-46e9-9afa-755fe558c4ea)
 
 ---
 
