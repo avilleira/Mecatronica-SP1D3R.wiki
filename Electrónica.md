@@ -28,6 +28,8 @@ Módulo para evitar que las baterías de litio se vacíen al completo y se cargu
 ## Módulo DC-DC LM2596S STEP-DOWN Ajustable 1.5V-30VD
 Módulo para regular la cantidad de potencial eléctrico que circula por el circuito. Tiene integrado un potenciómetro físico para regular el voltaje.
 
+![Módulo de carga](https://urjc-my.sharepoint.com/:i:/g/personal/j_avilleira_2019_alumnos_urjc_es/ETR2xOgt4c1DpBoPoYUMO5EB4DLMvy-fsPKFNPchafGrIw?e=x2NcLH)
+
 ## Servo Motores Tower-Pro SG-90
 Para el movimiento del robot se utilizan servo motores, los cuales pueden llegar a levantar más de 1kg. Estos servo motores sólo realizan rotaciones de 180º, suficiente movimiento para este proyecto puesto que para desplazar el SP1D3R, no necesitarán una rotación mayor a este rango. Además, al no tener que moverse 360º, el precio de éstos disminuía considerablemente.
 
