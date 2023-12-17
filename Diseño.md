@@ -56,6 +56,7 @@ Link: https://www.thingiverse.com/thing:1009659/files
 
 <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/85a34b19-a300-41bc-bc5d-70f1635855f9" width="500" height="400">
 
+
 ---
 
 ### Planes a futuro
