@@ -14,3 +14,7 @@ Para el movimiento del robot se utilizan servo motores, los cuales pueden llegar
 Durante el diseño de la araña nos dimos cuenta que la Raspberry Pi 3B+ no era capaz de alimentar todos los servos que usamos para moverla, lo que ocasionaba reinicios de la placa. Por lo tanto, tuvimos que añadir una batería para poder alimentar a todos los servos por separados sin usar la Raspberry. Con esto ya eramos capaces de poder alimentar todos los servos.
 
 ![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/49ec07126332aed8dc67e34f8fffe2502fea2f30/images/modulo-de-carga-10a-2-baterias-litio-18650-84v.jpg)
+
+## Esquema de conexiones
+
+![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/30cd2142628d0f136a5d36d3441f3769d00270af/images/Esquema.png)
