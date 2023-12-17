@@ -17,3 +17,5 @@ Este tipo de prototipos son fascinantes y versátiles, ya que pueden ser impleme
   SP1D3R puede participar en competiciones de robótica, poniendo a prueba su agilidad y capacidad para superar obstáculos. Esto no solo proporciona una plataforma para la innovación y el desarrollo tecnológico, sino que también fomenta la creatividad y la colaboración entre estudiantes y entusiastas de la robótica.
 
 En el desarrollo de SP1D3R, nos enfocamos en combinar la funcionalidad con la accesibilidad, permitiendo que este robot no solo sea una herramienta avanzada, sino también un medio para inspirar y educar a futuras generaciones de ingenieros y entusiastas de la tecnología.
+
+![a](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/813a7e2f-1304-46e9-9afa-755fe558c4ea)
