@@ -18,4 +18,3 @@ Este tipo de prototipos son fascinantes y versátiles, ya que pueden ser impleme
 
 En el desarrollo de SP1D3R, nos enfocamos en combinar la funcionalidad con la accesibilidad, permitiendo que este robot no solo sea una herramienta avanzada, sino también un medio para inspirar y educar a futuras generaciones de ingenieros y entusiastas de la tecnología.
 
-![a](https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/813a7e2f-1304-46e9-9afa-755fe558c4ea)
