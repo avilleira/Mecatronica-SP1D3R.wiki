@@ -40,6 +40,7 @@ En resumen, el proceso de diseño y simulación en FreeCAD ha sido enriquecedor.
 
 ### Patas
 * Las piezas que componen el soporte, rodilla, coxa y articulación se han tomado como referencia de un diseño previamente creado por otro autor para una araña robótica. La decisión de utilizar este recurso existente se basó en la conveniencia de aprovechar una solución ya probada y funcional. Sin embargo, se realizaron ajustes específicos en la pieza de la rodilla, debido a problemas identificados durante el ensamblaje. En particular, se abordó la cuestión del grosor insuficiente en ciertas áreas de la rodilla que resultaba en fragilidad durante el montaje. Estas modificaciones se llevaron a cabo con el objetivo de mejorar la resistencia y la durabilidad, adaptando el diseño original para cumplir con los requisitos específicos del proyecto.
+Link: https://www.thingiverse.com/thing:1009659/files
 
 <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/bdfd5124-b482-45bd-9a2d-f5decf0fc5e0" width="200" height="200">
 <img src="https://github.com/avilleira/Mecatronica-SP1D3R/assets/69489848/f657d9fc-a1b0-4c03-9578-f4b31efff734" width="200" height="200">
