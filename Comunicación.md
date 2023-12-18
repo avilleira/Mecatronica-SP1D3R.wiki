@@ -1,4 +1,4 @@
-En esta sección,explicaremos como solucionamos el problema de la comunicación con el robot. Para esto usamos la librería de Python Paho MQTT.
+Para una futura comunicación con un servidor, se piensa utilizar el servicio de comunicación MQTT
 
 ## Paho Mqtt
 
