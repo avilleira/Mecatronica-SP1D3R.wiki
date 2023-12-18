@@ -37,6 +37,3 @@ Para el movimiento del robot se utilizan servo motores, los cuales pueden llegar
 
 ![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/49ec07126332aed8dc67e34f8fffe2502fea2f30/images/Servos.JPG)
 
-## Esquema de conexiones
-
-![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/30cd2142628d0f136a5d36d3441f3769d00270af/images/Esquema.png)
