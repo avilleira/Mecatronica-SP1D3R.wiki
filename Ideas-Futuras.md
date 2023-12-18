@@ -32,5 +32,4 @@
    - Implementar capacidades de transmisión de datos para compartir información sobre el entorno.
 
 5. **Autonomía:**
-   - Investigar la posibilidad de agregar baterías recargables y eficientes para prolongar la autonomía de la araña.
    - Implementar sistemas de carga automática cuando la batería esté baja.
