@@ -2,15 +2,15 @@ Para esta sección, se explica todos los elementos de los que se compone el **SP
 
 La lista de elementos utilizados es la siguiente:
 
-| Elementos  | Número de Elementos |
-| ------------- | ------------- |
-| Raspberry Pi 3B+  | 1  |
-| Batería de Litio  | 4  |
-| Módulo de Carga | 1  |
-| MODULO DC-DC STEP-DOWN | 1  |
-| Servo-Motor SG90  | 18  |
-| Clema  | 19  |
-| Cables | NaN  |
+| Elementos  | Número de Elementos | Coste |
+| ------------- | ------------- | ------ |
+| Raspberry Pi 3B+  | 1  | 59.99 € |
+| Batería de Litio  | 4  | 28 € |
+| Módulo de Carga | 1  | 15.56 € |
+| MODULO DC-DC STEP-DOWN | 1  | 3.65 €
+| Servo-Motor SG90  | 18  | 62.62 €
+| Clema  | 19  | 3 € |
+| Cables | NaN  | 1 € |
 
 ## Microprocesador: Raspberry Pi 3B+
 Es un microprocesador de la marca **RASPBERRY** utilizado comúnmente para la industria. Debido a su amplia funcionalidad y alto rendimiento, se puede usar también como emulador de otras máquinas, como máquinas recreativas. Debido a la cantidad de pines de salida y entrada, también se puede utilizar para proyectos de robótica como este, permitiendo su programación con lenguajes de código abierto como Python. 
@@ -36,4 +36,3 @@ Módulo para regular la cantidad de potencial eléctrico que circula por el circ
 Para el movimiento del robot se utilizan servo motores, los cuales pueden llegar a levantar más de 1kg. Estos servo motores sólo realizan rotaciones de 180º, suficiente movimiento para este proyecto puesto que para desplazar el SP1D3R, no necesitarán una rotación mayor a este rango. Además, al no tener que moverse 360º, el precio de éstos disminuía considerablemente.
 
 ![](https://github.com/avilleira/Mecatronica-SP1D3R/blob/49ec07126332aed8dc67e34f8fffe2502fea2f30/images/Servos.JPG)
-
