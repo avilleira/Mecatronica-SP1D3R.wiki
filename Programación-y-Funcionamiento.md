@@ -1,7 +1,7 @@
 ## Introducción
 Se plantea como idea inicial, que SP1D3R sea capaz de moverse independiente, realizando el proceso de andar simulando el comportamiento de un hexápodo. Así mismo se busca comandarle acciones enviándoselas a un servidor y **SP1D3R** las recibe.
 
-Este códgo se ha desarrollado en Python.
+Este código se ha desarrollado en Python.
 
 ## Solución Actual: [spider_helloworld.py](https://github.com/avilleira/Mecatronica-SP1D3R/blob/main/code/spider_helloworld.py)
 Debido a la complejidad que es el montaje y desarrollo de este proyecto, se ha conseguido el programa básico para que cualquier persona se sienta atraído para utilizar esta idea. **HELLO WORLD!**
