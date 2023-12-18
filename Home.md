@@ -1,6 +1,8 @@
 # SP1D3R
 
-Dentro de este apartado, vamos a explicar el proceso que llevamos a cabo para el diseño de nuestra araña robótica, planteando la situación primero. ¿Qué es lo que queríamos hacer y por qué este proyecto puede dar solución a la problemática propuesta por el profesor?
+Dentro de este apartado, vamos a explicar el proceso que llevamos a cabo para el diseño de nuestra araña robótica, planteando la situación primero.
+
+El desarrollo de SP1D3r rompe con el esquema estandarizado de robótica móvil, ya que en vez de hacer uso de ruedas, se hace uso de patas. Esto le añade complejidad y a su vez, supone un gran reto
 
 ## Araña Robótica
 
